@@ -27,6 +27,7 @@ public class MainActivity extends Activity {
         root.setOrientation(LinearLayout.VERTICAL);
         root.setGravity(Gravity.CENTER);
         root.setBackgroundColor(BG);
+        root.setFitsSystemWindows(true); // targetSdk 35+ draws edge-to-edge
         int pad = (int) (24 * getResources().getDisplayMetrics().density);
         root.setPadding(pad, pad, pad, pad);
 

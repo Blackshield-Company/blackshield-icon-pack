@@ -14,7 +14,7 @@ if (credsFile.exists()) {
 
 android {
     namespace 'com.synthalorian.blackshieldicons'
-    compileSdk 35
+    compileSdk 36
 
     signingConfigs {
         release {
@@ -30,7 +30,7 @@ android {
     defaultConfig {
         applicationId 'com.synthalorian.blackshieldicons'
         minSdk 21
-        targetSdk 35
+        targetSdk 36
         versionCode 1
         versionName '1.0.0'
     }

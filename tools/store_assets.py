@@ -59,8 +59,15 @@ def vgrad(size, top, bottom) -> Image.Image:
     return im
 
 
+RED_DRAWABLES = ROOT / "app" / "src" / "red" / "res" / "drawable-xxxhdpi"
+_livery = {"current": "bone"}
+
+
 def load_icon(name: str, px: int) -> Image.Image | None:
-    p = DRAWABLES / f"{name}.webp"
+    # The red livery ships its own recoloured drawables; fall back to main.
+    p = RED_DRAWABLES / f"{name}.webp" if _livery["current"] == "red" else DRAWABLES / f"{name}.webp"
+    if not p.exists():
+        p = DRAWABLES / f"{name}.webp"
     if not p.exists():
         return None
     return Image.open(p).convert("RGBA").resize((px, px), Image.LANCZOS)
@@ -95,7 +102,8 @@ def feature_graphic(livery: str, pal: dict) -> None:
     name = "BLACKSHIELD RED" if livery == "red" else "BLACKSHIELD"
     f_big = fit_font(name, max_w, 96)
     f_small = fit_font("ICONS", max_w, 34)
-    tag = "dark steel  ·  bone glyphs  ·  one blood accent"
+    tag = ("dark steel  ·  blood glyphs  ·  one bone accent" if livery == "red"
+           else "dark steel  ·  bone glyphs  ·  one blood accent")
     f_tag = fit_font(tag, max_w, 26)
     d.text((tx, 140), name, font=f_big, fill=BONE_HI)
     d.text((tx + 2, 140 + f_big.size + 20), "ICONS", font=f_small, fill=pal["accent"])
@@ -104,6 +112,7 @@ def feature_graphic(livery: str, pal: dict) -> None:
 
 
 def screenshot(livery: str, pal: dict, grid: list[str], fname: str, title: str) -> None:
+    _livery["current"] = livery
     W, H = 1080, 2400
     im = vgrad((W, H), "#0B0B0F", "#14141B").convert("RGBA")
     d = ImageDraw.Draw(im)
@@ -137,7 +146,8 @@ def main() -> None:
         print(f"livery: {livery}")
         hi_res_icon(livery, pal)
         feature_graphic(livery, pal)
-        screenshot(livery, pal, GRID_A, "shot-1.png", "your apps, in bone and steel")
+        screenshot(livery, pal, GRID_A, "shot-1.png",
+                   "your apps, in blood and steel" if livery == "red" else "your apps, in bone and steel")
         screenshot(livery, pal, GRID_B, "shot-2.png", "every icon, one language")
     print("done -> store-assets/")
 

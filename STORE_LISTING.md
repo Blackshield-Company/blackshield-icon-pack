@@ -1,34 +1,20 @@
 # Play Store Listing — Blackshield Icons ($0.99)
 
-## App name
-Blackshield Icons
+## Listing text
+Bone: fastlane/metadata/bone/android/en-US/ (title, short and full description, images, changelog).
+Red: fastlane/metadata/red/android/en-US/ (separate listing, own title and copy).
+Step-by-step submission and declarations: PLAY_SUBMISSION.md. Trademark review: docs/TRADEMARK_REVIEW.md.
 
-## Short description (80 chars max)
-Every icon. Dark steel, bone glyphs, one blood accent. 13,700+ apps covered.
+## App names
+- Blackshield Icons (bone livery, com.synthalorian.blackshieldicons)
+- Blackshield Red (red livery, com.synthalorian.blackshieldicons.red)
 
-## Full description (4000 chars max)
-Blackshield Icons is a full-coverage icon pack with a single, uncompromising
-language: a dark steel tile, a bone-white glyph, and one blood-red accent.
-No rainbow chaos. No half-themed home screen.
+## Short descriptions (80 chars max)
+- Bone: Every icon. Dark steel, bone glyphs, one blood accent. 13,700+ apps covered.
+- Red: Every icon. Dark steel, blood glyphs, one bone accent. 13,700+ apps covered.
 
-**48,000+ app components mapped — 13,700+ apps — 100% coverage of the
-Arcticons database.** If an app exists, Blackshield themes it. And for the
-apps nobody's ever heard of, Blackshield wraps them automatically: unthemed
-icons are masked, scaled, and set on the same steel tile, so your home screen
-never breaks formation.
-
-**The look**
-- Dark steel tile with a subtle vertical gradient and hairline edge
-- Bone-gradient glyphs, redrawn on a consistent 24-grid
-- A single blood accent — one dash, every icon, no exceptions
-- Adaptive icons, monochrome (themed icons) support, and 20 launchers
-  supported out of the box — including Nova, Lawnchair, Smart Launcher,
-  Niagara, Action, and more
-
-**Also available: Blackshield Red** — the canon swap. Blood glyphs on steel
-with a bone dash, for when the grid runs hot.
-
-No ads. No tracking. No internet permission. Just icons.
+## Full description
+See the full_description.txt in each fastlane folder. (The old copy named a third-party icon project; that was removed from the store text.)
 
 ## Category
 Personalization
@@ -47,14 +33,14 @@ icon pack, dark icons, minimal icons, adaptive icons, monochrome
 - Expected rating: Everyone
 
 ## Data safety (Play Console form)
-- Collects or shares NO data — check "No data collected" across the board.
+- Collects or shares NO data. No permissions declared in the manifest.
 - Privacy policy URL:
   https://github.com/Blackshield-Company/blackshield-icon-pack/blob/main/PRIVACY.md
 
 ## Store assets (generated, in repo under store-assets/)
 - icon-512.png (hi-res icon)
 - feature-1024x500.png (feature graphic)
-- shot-1.png, shot-2.png (phone screenshots 1080x2400)
+- shot-1.png, shot-2.png (phone screenshots 1080x2400; shot-1 contains third-party brand logos, see docs/TRADEMARK_REVIEW.md)
 - Same set for bone/ and red/ liveries (red = separate $0.99 listing)
 
 ## Price

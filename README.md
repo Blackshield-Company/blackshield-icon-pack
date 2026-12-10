@@ -73,12 +73,17 @@ appfilter.xml) — nothing on the home screen looks out of place.
   "Blackshield Red", applicationId suffix `.red` (installs alongside bone).
   `python3 tools/forge_icons.py --variant red && ./gradlew assembleRedDebug`
 
-## Ship checklist (Play, $0.99–1.99)
+## Ship checklist (Play, $0.99 per colorway)
+
+Bone and Red are two separate paid listings at $0.99 each.
+Full steps: PLAY_SUBMISSION.md. Trademark review: docs/TRADEMARK_REVIEW.md.
 
 - [x] 100% coverage of the known-app database (48,120 components)
-- [ ] Release signing key (Play App Signing) + `assembleRelease`
-- [ ] 512px store icon + feature graphic (1024×500) + screenshots
-- [ ] Privacy policy URL (trivial: pack collects nothing, but Play requires one)
-- [ ] Content rating questionnaire
-- [ ] Optional: dashboard app (Blueprint/CandyBar) for icon requests & apply flow
-- [ ] Set price in Play Console ($0.99 intro)
+- [x] targetSdk and compileSdk 36, release AABs build for both liveries
+- [x] 512px store icon + feature graphic (1024x500) + screenshots, per livery
+- [x] fastlane metadata per livery (fastlane/metadata/bone, fastlane/metadata/red)
+- [x] Privacy policy URL (PRIVACY.md, must stay public)
+- [ ] Upload key (tools/make-upload-key.sh), then signed bundleBoneRelease and bundleRedRelease
+- [ ] Merchant payments profile, Play Console app setup, content rating, data safety
+- [ ] Decide on brand-logo risk (docs/TRADEMARK_REVIEW.md)
+- [ ] Set price in Play Console ($0.99 each)

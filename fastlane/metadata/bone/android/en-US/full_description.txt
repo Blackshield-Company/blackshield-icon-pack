@@ -1,0 +1,17 @@
+Blackshield Icons is a full-coverage icon pack with a single, uncompromising language: a dark steel tile, a bone-white glyph and one blood-red accent. No rainbow chaos. No half-themed home screen.
+
+48,000+ app components mapped across 13,700+ apps. If an app exists, it gets themed. For the apps nobody has heard of, unthemed icons are masked, scaled and set on the same steel tile automatically, so your home screen never breaks formation.
+
+THE LOOK
+- Dark steel tile with a subtle vertical gradient and hairline edge
+- Bone-gradient glyphs, redrawn on a consistent 24-point grid
+- A single blood accent dash on every icon, no exceptions
+- Adaptive icons and monochrome (themed icons) support
+- Works with 20 launchers out of the box, including Nova, Lawnchair, Smart Launcher, Niagara and Action
+
+HOW TO APPLY
+Open your launcher's settings, pick Blackshield as the icon pack, done. This is an icon pack, so it needs a compatible third-party launcher (a launcher that supports icon packs).
+
+Also available as a separate app: Blackshield Red, the canon swap with blood glyphs on steel and a bone dash.
+
+No ads. No tracking. No internet permission. Pay once, no subscriptions.
